@@ -93,12 +93,12 @@ TrelloPowerUp.initialize(
     },
 
     'card-buttons'(t, opts) {
-      if (opts.context.permissions.board !== 'write') return [];
+      const canWrite = opts.context.permissions.board === 'write';
 
       return getEnrichedData(t).then((data) => {
         const buttons = [];
 
-        if (data?.habit?.enabled) {
+        if (canWrite && data?.habit?.enabled) {
           const done = isDoneToday(data.completions, timezone);
           buttons.push({
             icon: iconUrl,
@@ -125,7 +125,7 @@ TrelloPowerUp.initialize(
             return tInner.popup({
               title: data?.habit?.enabled ? 'Habit settings' : 'Enable Habits',
               url: './settings.html',
-              height: 520,
+              height: canWrite ? 520 : 480,
             });
           },
         });

@@ -1,0 +1,43 @@
+docs/js/habit-view.css
+  s_919b77c7cc5049::t_c73899dca59fbf 1
+docs/js/index.js
+  s_919b77c7cc5049::t_c73899dca59fbf 1
+docs/js/habit-view.js
+  s_919b77c7cc5049::t_c73899dca59fbf 1,6,9,11-17,19,22,26,28-29,38,41,45,57,59
+docs/js/settings.js
+  s_919b77c7cc5049::t_c73899dca59fbf 1
+docs/js/index.css
+  s_919b77c7cc5049::t_c73899dca59fbf 1
+package.json
+  s_919b77c7cc5049::t_0651f6a0907379 7-9,14
+src/index.js
+  s_919b77c7cc5049::t_059f3df922aa3c 95-109
+docs/settings.html
+  s_919b77c7cc5049::t_a208dac8cd2583 127
+  s_919b77c7cc5049::t_e615c28c61b644 7
+scripts/build.mjs
+  s_919b77c7cc5049::t_078d09f3437a33 1-25
+docs/habit-view.html
+  s_919b77c7cc5049::t_cafeca922fb97e 7
+  s_919b77c7cc5049::t_5e4d1fb4229070 12
+docs/js/settings.css
+  s_919b77c7cc5049::t_c73899dca59fbf 1
+docs/index.html
+  s_919b77c7cc5049::t_3e2d27daca8176 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.13",
+  "base_commit_sha": "e7cfea587a9e4a57d15e24de92a6ad139f1a67cc",
+  "prompts": {},
+  "sessions": {
+    "s_919b77c7cc5049": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dd5b4deb-2d88-4b5f-9b4a-10f840a9e189",
+        "model": "composer-2.5"
+      },
+      "human_author": "Vasyl Hlodan <hlodanvasyl@gmail.com>"
+    }
+  }
+}

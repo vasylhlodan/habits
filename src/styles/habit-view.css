@@ -1,0 +1,208 @@
+@import './shared.css';
+
+.habit-view {
+  padding: 0;
+}
+
+.top-stats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.stats-col {
+  flex: 1;
+}
+
+.stats-col h2 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.streak-value {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.streak-label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.identity-block {
+  padding: 12px;
+  background: var(--surface-raised);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.identity-block strong {
+  display: block;
+  font-style: normal;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.quick-log {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 14px;
+  font-size: 15px;
+}
+
+.heatmap-section {
+  margin-bottom: 12px;
+}
+
+.heatmap-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin: 0 0 8px;
+}
+
+.heatmap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.heatmap-cell {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  background: var(--border);
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+  border: none;
+  padding: 0;
+}
+
+.heatmap-cell:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.heatmap-cell.level-0 {
+  background: var(--border);
+}
+
+.heatmap-cell.level-1 {
+  background: rgba(99, 102, 241, 0.35);
+}
+
+.heatmap-cell.level-2 {
+  background: rgba(99, 102, 241, 0.55);
+}
+
+.heatmap-cell.level-3 {
+  background: rgba(99, 102, 241, 0.75);
+}
+
+.heatmap-cell.level-4 {
+  background: var(--accent);
+}
+
+.heatmap-cell.skipped {
+  background: transparent;
+  border: 1px dashed var(--border);
+  opacity: 0.4;
+}
+
+.heatmap-cell.future {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.heatmap-legend span {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.week-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.week-day {
+  flex: 0 0 auto;
+  width: 40px;
+  text-align: center;
+}
+
+.week-day-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.15s;
+  color: var(--text-muted);
+}
+
+.week-day-btn.done {
+  background: var(--success);
+  border-color: var(--success);
+  color: #fff;
+}
+
+.week-day-btn.today {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.week-day-btn:not(.scheduled) {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.week-day-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.insights {
+  margin-top: 8px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 32px 16px;
+  color: var(--text-muted);
+}

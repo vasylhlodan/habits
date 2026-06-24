@@ -1,5 +1,5 @@
 // Replace with your Trello Power-Up API key from https://trello.com/power-ups/admin
-export const APP_KEY = 'YOUR_TRELLO_APP_KEY';
+export const APP_KEY = 'f446fa5249f1b9414f794d1994762c62';
 export const APP_NAME = 'Habits';
 
 export const DEFAULT_HABIT = {

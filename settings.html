@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habit settings</title>
+  <link rel="stylesheet" href="./js/settings.css" />
+  <script src="https://p.trellocdn.com/power-up.min.js"></script>
+  <script src="https://api.trello.com/1/client.js?key=f446fa5249f1b9414f794d1994762c62"></script>
+</head>
+<body>
+  <div id="enable-screen" class="enable-screen">
+    <div class="icon-ring">🎯</div>
+    <h2>Build habits on every card</h2>
+    <p>Identity-based tracking with flexible schedules, grace days, and beautiful progress insights.</p>
+    <ul class="feature-list">
+      <li>Log completions in one tap</li>
+      <li>Flexible X-times-per-week schedules</li>
+      <li>12-week consistency heatmap</li>
+      <li>Minimum viable habit (2-minute rule)</li>
+      <li>Grace days — progress over perfection</li>
+    </ul>
+    <button class="btn btn-primary" id="enable-btn">Enable on this card</button>
+    <br />
+    <button class="link-btn" id="how-to-enable-btn">How it works</button>
+  </div>
+
+  <div id="settings-form" class="habits-settings hidden">
+    <div class="hero">
+      <h1>Habit settings</h1>
+      <p>Design the habit, then show up consistently.</p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">Identity & intention</p>
+      <div class="field">
+        <label for="identity">Who you're becoming</label>
+        <input id="identity" type="text" placeholder="I am someone who moves every day" />
+        <p class="field-hint">Identity-based habits stick longer than outcome goals.</p>
+      </div>
+      <div class="field">
+        <label for="intention">When / then plan</label>
+        <input id="intention" type="text" placeholder="After morning coffee, I will stretch for 2 minutes" />
+      </div>
+      <div class="field">
+        <label for="minimum-viable">Minimum viable habit</label>
+        <input id="minimum-viable" type="text" placeholder="2 push-ups, 1 page, 5 deep breaths" />
+        <p class="field-hint">The smallest version that still counts. Never miss twice.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-title">Schedule</p>
+      <div class="field">
+        <label for="schedule-type">Habit type</label>
+        <select id="schedule-type">
+          <option value="daily">Daily — every day counts</option>
+          <option value="flexible">Flexible — X times per week</option>
+          <option value="specific">Specific days — pick weekdays</option>
+        </select>
+      </div>
+
+      <div id="flexible-panel" class="schedule-panel">
+        <div class="row-2">
+          <div class="field">
+            <label for="target-per-week">Target per week</label>
+            <select id="target-per-week">
+              <option value="7">7</option>
+              <option value="6">6</option>
+              <option value="5">5</option>
+              <option value="4">4</option>
+              <option value="3">3</option>
+              <option value="2">2</option>
+              <option value="1">1</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="grace-days">Grace days / week</label>
+            <select id="grace-days">
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+            </select>
+          </div>
+        </div>
+        <p class="field-hint">Grace days reward consistency over perfection — miss a day, keep the week.</p>
+      </div>
+
+      <div id="specific-panel" class="schedule-panel">
+        <p class="field-hint" style="margin-bottom:8px">Tap days this habit is scheduled</p>
+        <div class="schedule-grid">
+          <button type="button" class="day-chip" data-day="0">Su</button>
+          <button type="button" class="day-chip active" data-day="1">Mo</button>
+          <button type="button" class="day-chip active" data-day="2">Tu</button>
+          <button type="button" class="day-chip active" data-day="3">We</button>
+          <button type="button" class="day-chip active" data-day="4">Th</button>
+          <button type="button" class="day-chip active" data-day="5">Fr</button>
+          <button type="button" class="day-chip" data-day="6">Sa</button>
+        </div>
+      </div>
+
+      <div class="field" style="margin-top:12px">
+        <label for="first-day-of-week">Week starts on</label>
+        <select id="first-day-of-week">
+          <option value="MONDAY">Monday</option>
+          <option value="SUNDAY">Sunday</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-title">Mobile logging via comments</p>
+      <div class="comment-row">
+        <input id="comment-filter" type="text" placeholder="Comment keyword (e.g. DONE)" disabled />
+        <button class="btn btn-secondary" id="auth-btn">Connect</button>
+      </div>
+      <p class="field-hint">Comments containing this keyword on the card count as completions.</p>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-danger" id="remove-btn">Remove</button>
+      <button class="btn btn-secondary" id="how-to-btn">Help</button>
+      <button class="btn btn-primary" id="save-btn">Save</button>
+    </div>
+  </div>
+
+  <script src="./js/settings.js"></script>
+</body>
+</html>

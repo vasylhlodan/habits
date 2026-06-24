@@ -1,0 +1,23 @@
+src/config.js
+  s_919b77c7cc5049::t_6889b12e04b70e 2
+.gitignore
+  s_919b77c7cc5049::t_8ffc4802b08ad3 4-5
+docs/settings.html
+  s_919b77c7cc5049::t_12a510dffe1d6f 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.13",
+  "base_commit_sha": "8cc7a3754c3f357aee4cf09162f933a15322fdfb",
+  "prompts": {},
+  "sessions": {
+    "s_919b77c7cc5049": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dd5b4deb-2d88-4b5f-9b4a-10f840a9e189",
+        "model": "composer-2.5"
+      },
+      "human_author": "Vasyl Hlodan <hlodanvasyl@gmail.com>"
+    }
+  }
+}

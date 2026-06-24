@@ -92,6 +92,21 @@ TrelloPowerUp.initialize(
       });
     },
 
+    'board-buttons'(t) {
+      return [
+        {
+          icon: iconUrl,
+          text: 'Habits',
+          callback(tInner) {
+            return tInner.alert({
+              message:
+                'Open any card, then click "Habits" in the card sidebar to enable tracking on that card.',
+            });
+          },
+        },
+      ];
+    },
+
     'card-buttons'(t, opts) {
       const canWrite = opts.context.permissions.board === 'write';
 
